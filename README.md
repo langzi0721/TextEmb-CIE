@@ -74,3 +74,5 @@ python ../code/SI-E-pca.py
 | rdkit | 2025.09.2 |
 | transformers | 4.57.5 |
 | openai | 1.100.2 |
+
+Contact: 3031638240@qq.com
